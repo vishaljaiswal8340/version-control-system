@@ -1,0 +1,5 @@
+.env
+node_modules/
+**/.DS_Store
+config/aws-config.js
+config/aws-config.js
